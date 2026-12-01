@@ -4,7 +4,7 @@
 
 <p align="center">Applied AI Engineer at <a href="https://pingaura.ai">PingAura AI</a>, building AI agents, Web3 apps and mobile products. 6x hackathon winner.</p>
 
-<p align="center"><a href="https://linkedin.com/in/kunalshah017">LinkedIn</a> · <a href="https://x.com/kunalshah017_v2">X</a> · <a href="https://www.youtube.com/@kunalshah017">YouTube</a> · <a href="https://kunalshah017.is-a.dev">Website</a></p>
+<p align="center"><a href="https://linkedin.com/in/kunalshah017">LinkedIn</a> · <a href="https://x.com/kunalshah017_v2">X</a> · <a href="https://www.youtube.com/@kunalshah017">YouTube</a></p>
 
 ## My Top Projects
 

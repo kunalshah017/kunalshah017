@@ -22,12 +22,12 @@
 ## Recently Merged
 
 <!-- recent-prs:start -->
+- **[buymychat](https://github.com/Team-Managed/buymychat)** · [BMC-47, BMC-49, BMC-50: cloud store, hosted model calls and training data](https://github.com/Team-Managed/buymychat/pull/11) · 5 Dec 2026
+- **[buymychat](https://github.com/Team-Managed/buymychat)** · [BMC-51: Update PLAN, README and AGENTS for the hosted architecture](https://github.com/Team-Managed/buymychat/pull/10) · 4 Dec 2026
 - **[fheENV](https://github.com/Team-Managed/fheENV)** · [feat(frontend): robots.txt, llms.txt and the fheENV favicon](https://github.com/Team-Managed/fheENV/pull/49) · 20 Nov 2026
 - **[EVM-Web3MCP](https://github.com/Team-Managed/EVM-Web3MCP)** · [SDK 0.0.2: accept the manifest fields search added](https://github.com/Team-Managed/EVM-Web3MCP/pull/11) · 7 Nov 2026
 - **[EVM-Web3MCP](https://github.com/Team-Managed/EVM-Web3MCP)** · [Docs: an onchain web for AI agents](https://github.com/Team-Managed/EVM-Web3MCP/pull/10) · 6 Nov 2026
 - **[Solana-Web3MCP](https://github.com/Team-Managed/Solana-Web3MCP)** · [Use web3mcp.org across the website and project](https://github.com/Team-Managed/Solana-Web3MCP/pull/5) · 19 Oct 2026
-- **[Solana-Web3MCP](https://github.com/Team-Managed/Solana-Web3MCP)** · [Document Web3MCP project and remove local design config](https://github.com/Team-Managed/Solana-Web3MCP/pull/4) · 18 Oct 2026
-- **[fheENV](https://github.com/Team-Managed/fheENV)** · [feat(cli): add production-grade cross-platform signer custody](https://github.com/Team-Managed/fheENV/pull/42) · 31 Jul 2026
 <!-- recent-prs:end -->
 
 ## Tech Stack

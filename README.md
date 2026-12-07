@@ -22,8 +22,8 @@
 ## Recently Merged
 
 <!-- recent-prs:start -->
-- **[buymychat](https://github.com/Team-Managed/buymychat)** · [BMC-77: lead a Pack's skill summary with Key facts pulled from its bodies and quotes](https://github.com/Team-Managed/buymychat/pull/62) · 6 Dec 2026
-- **[buymychat](https://github.com/Team-Managed/buymychat)** · [BMC-77: install a Pack as a short summary skill, with its full notes in reference.md](https://github.com/Team-Managed/buymychat/pull/61) · 6 Dec 2026
+- **[buymychat](https://github.com/Team-Managed/buymychat)** · [BMC-97: Wallet onboarding: themed connect page, name only to sell, skip a funded top-up, release 0.1.2](https://github.com/Team-Managed/buymychat/pull/78) · 6 Dec 2026
+- **[buymychat](https://github.com/Team-Managed/buymychat)** · [BMC-34: a new opening hook that names no single coding agent](https://github.com/Team-Managed/buymychat/pull/77) · 6 Dec 2026
 <!-- recent-prs:end -->
 
 ## Tech Stack

@@ -60,3 +60,21 @@ test("genUsageSvg renders escaped, well-formed text", () => {
   assert.match(genUsageSvg(s, "light"), /fill="#F6F8FA"/);
   assert.strictEqual(formatTokens(1_234_000_000), "1.23B");
 });
+
+test("Antigravity usage maps to display name and dedicated purple colors", () => {
+  const antigravityReport = {
+    daily: [
+      {
+        period: "2026-11-19",
+        totalTokens: 100,
+        totalCost: 1,
+        agents: [{ agent: "claude", totalTokens: 60 }, { agent: "antigravity", totalTokens: 40 }],
+        modelBreakdowns: [breakdown("gemini-4-neon", 40)],
+      },
+    ],
+  };
+  const s = summarizeUsage(antigravityReport, 1, new Date(2026, 10, 19));
+  assert.deepStrictEqual(s.agents.map((a) => [a.name, a.share]), [["Claude Code", 0.6], ["Antigravity", 0.4]]);
+  assert.match(genUsageSvg(s, "dark"), /fill="#A371F7"/);
+  assert.match(genUsageSvg(s, "light"), /fill="#8250DF"/);
+});

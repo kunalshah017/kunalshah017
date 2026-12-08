@@ -7,7 +7,7 @@ const THEMES = {
     accent: "#58A6FF",
     text: "#E6EDF3",
     muted: "#9198A1",
-    agents: { claude: "#D97757", codex: "#58A6FF", opencode: "#9198A1" },
+    agents: { claude: "#D97757", codex: "#58A6FF", antigravity: "#A371F7", opencode: "#9198A1" },
   },
   light: {
     bg: "#F6F8FA",
@@ -16,7 +16,7 @@ const THEMES = {
     accent: "#0969DA",
     text: "#1F2328",
     muted: "#59636E",
-    agents: { claude: "#D97757", codex: "#0969DA", opencode: "#59636E" },
+    agents: { claude: "#D97757", codex: "#0969DA", antigravity: "#8250DF", opencode: "#59636E" },
   },
 };
 

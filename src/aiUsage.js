@@ -1,4 +1,4 @@
-// Builds the "Intern Timesheet" card from local AI agent logs (Claude Code, Codex, OpenCode) via ccusage.
+// Builds the "Intern Timesheet" card from local AI agent logs (Claude Code, Codex, OpenCode, Antigravity) via ccusage.
 // Usage: node src/aiUsage.js [--push] [saved-ccusage-report.json]
 const { execFileSync } = require("child_process");
 const fs = require("fs");

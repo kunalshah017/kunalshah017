@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="268" viewBox="0 0 840 268" role="img" aria-labelledby="title desc">
   <title id="title">AI Agent Usage</title>
-  <desc id="desc">AI agent usage over the last 30 days: 15.65B tokens across Claude Code, Antigravity, OpenCode.</desc>
+  <desc id="desc">AI agent usage over the last 30 days: 15.84B tokens across Claude Code, Antigravity, OpenCode.</desc>
   <style>
     text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
     .sub, .label, .axis, .pct { fill: #59636E; }
@@ -13,12 +13,12 @@
   </style>
   <rect x="0.5" y="0.5" width="839" height="267" rx="6" fill="#F6F8FA" stroke="#D1D9E0"/>
   <text x="28" y="42" class="sub">Coding agents I work with · last 30 days</text>
-  <text x="812" y="42" class="sub" text-anchor="end">updated 9 Dec 2026</text>
+  <text x="812" y="42" class="sub" text-anchor="end">updated 10 Dec 2026</text>
   <g transform="translate(0 -22)">
   <text x="28" y="112" class="label">TOKENS PROCESSED</text>
-  <text x="28" y="144" class="value" font-size="26">15.65B</text>
+  <text x="28" y="144" class="value" font-size="26">15.84B</text>
   <text x="228" y="112" class="label">API-EQUIVALENT COST</text>
-  <text x="228" y="144" class="value" font-size="26">$5,808</text>
+  <text x="228" y="144" class="value" font-size="26">$5,840</text>
   <text x="428" y="112" class="label">ACTIVE DAYS</text>
   <text x="428" y="144" class="value" font-size="26">30/30</text>
   <text x="628" y="112" class="label">TOP MODEL</text>
@@ -26,47 +26,47 @@
   <text x="28" y="176" class="label">BY AGENT</text>
   <text x="28" y="200" class="agent">Claude Code</text>
   <rect x="128" y="192" width="220" height="8" rx="4" fill="#E6EAEF"/>
-  <rect x="128" y="192" width="212.6" height="8" rx="4" fill="#D97757"/>
-  <text x="358" y="200" class="pct">97%</text>
+  <rect x="128" y="192" width="208.5" height="8" rx="4" fill="#D97757"/>
+  <text x="358" y="200" class="pct">95%</text>
   <text x="28" y="224" class="agent">Antigravity</text>
   <rect x="128" y="216" width="220" height="8" rx="4" fill="#E6EAEF"/>
-  <rect x="128" y="216" width="6.4" height="8" rx="4" fill="#8250DF"/>
-  <text x="358" y="224" class="pct">3%</text>
+  <rect x="128" y="216" width="10.6" height="8" rx="4" fill="#8250DF"/>
+  <text x="358" y="224" class="pct">5%</text>
   <text x="28" y="248" class="agent">OpenCode</text>
   <rect x="128" y="240" width="220" height="8" rx="4" fill="#E6EAEF"/>
   <rect x="128" y="240" width="2.0" height="8" rx="4" fill="#59636E"/>
   <text x="358" y="248" class="pct">&lt;1%</text>
   <text x="440" y="176" class="label">TOKENS PER DAY</text>
-  <rect x="440.0" y="248.5" width="9.4" height="3.5" rx="2" fill="#0969DA"><title>2026-11-10: 122.5M tokens</title></rect>
-  <rect x="452.4" y="243.4" width="9.4" height="8.6" rx="2" fill="#0969DA"><title>2026-11-11: 302.1M tokens</title></rect>
-  <rect x="464.8" y="234.4" width="9.4" height="17.6" rx="2" fill="#0969DA"><title>2026-11-12: 617.8M tokens</title></rect>
-  <rect x="477.2" y="243.6" width="9.4" height="8.4" rx="2" fill="#0969DA"><title>2026-11-13: 296.0M tokens</title></rect>
-  <rect x="489.6" y="241.8" width="9.4" height="10.2" rx="2" fill="#0969DA"><title>2026-11-14: 357.6M tokens</title></rect>
-  <rect x="502.0" y="243.9" width="9.4" height="8.1" rx="2" fill="#0969DA"><title>2026-11-15: 286.0M tokens</title></rect>
-  <rect x="514.4" y="248.4" width="9.4" height="3.6" rx="2" fill="#0969DA"><title>2026-11-16: 127.6M tokens</title></rect>
-  <rect x="526.8" y="248.7" width="9.4" height="3.3" rx="2" fill="#0969DA"><title>2026-11-17: 114.4M tokens</title></rect>
-  <rect x="539.2" y="237.6" width="9.4" height="14.4" rx="2" fill="#0969DA"><title>2026-11-18: 506.7M tokens</title></rect>
-  <rect x="551.6" y="249.0" width="9.4" height="3.0" rx="2" fill="#0969DA"><title>2026-11-19: 100.9M tokens</title></rect>
-  <rect x="564.0" y="216.6" width="9.4" height="35.4" rx="2" fill="#0969DA"><title>2026-11-20: 1.24B tokens</title></rect>
-  <rect x="576.4" y="224.4" width="9.4" height="27.6" rx="2" fill="#0969DA"><title>2026-11-21: 968.8M tokens</title></rect>
-  <rect x="588.8" y="249.0" width="9.4" height="3.0" rx="2" fill="#0969DA"><title>2026-11-22: 73.4M tokens</title></rect>
-  <rect x="601.2" y="240.4" width="9.4" height="11.6" rx="2" fill="#0969DA"><title>2026-11-23: 406.4M tokens</title></rect>
-  <rect x="613.6" y="241.4" width="9.4" height="10.6" rx="2" fill="#0969DA"><title>2026-11-24: 373.9M tokens</title></rect>
-  <rect x="626.0" y="221.1" width="9.4" height="30.9" rx="2" fill="#0969DA"><title>2026-11-25: 1.09B tokens</title></rect>
-  <rect x="638.4" y="226.7" width="9.4" height="25.3" rx="2" fill="#0969DA"><title>2026-11-26: 890.7M tokens</title></rect>
-  <rect x="650.8" y="237.0" width="9.4" height="15.0" rx="2" fill="#0969DA"><title>2026-11-27: 528.9M tokens</title></rect>
-  <rect x="663.2" y="237.3" width="9.4" height="14.7" rx="2" fill="#0969DA"><title>2026-11-28: 517.7M tokens</title></rect>
-  <rect x="675.6" y="248.8" width="9.4" height="3.2" rx="2" fill="#0969DA"><title>2026-11-29: 113.9M tokens</title></rect>
-  <rect x="688.0" y="243.1" width="9.4" height="8.9" rx="2" fill="#0969DA"><title>2026-11-30: 313.9M tokens</title></rect>
-  <rect x="700.4" y="249.0" width="9.4" height="3.0" rx="2" fill="#0969DA"><title>2026-12-01: 2.7M tokens</title></rect>
-  <rect x="712.8" y="236.9" width="9.4" height="15.1" rx="2" fill="#0969DA"><title>2026-12-02: 529.6M tokens</title></rect>
-  <rect x="725.2" y="231.5" width="9.4" height="20.5" rx="2" fill="#0969DA"><title>2026-12-03: 720.5M tokens</title></rect>
-  <rect x="737.6" y="235.6" width="9.4" height="16.4" rx="2" fill="#0969DA"><title>2026-12-04: 577.1M tokens</title></rect>
-  <rect x="750.0" y="208.9" width="9.4" height="43.1" rx="2" fill="#0969DA"><title>2026-12-05: 1.51B tokens</title></rect>
-  <rect x="762.4" y="182.0" width="9.4" height="70.0" rx="2" fill="#0969DA"><title>2026-12-06: 2.46B tokens</title></rect>
-  <rect x="774.8" y="244.2" width="9.4" height="7.8" rx="2" fill="#0969DA"><title>2026-12-07: 274.9M tokens</title></rect>
-  <rect x="787.2" y="245.9" width="9.4" height="6.1" rx="2" fill="#0969DA"><title>2026-12-08: 216.1M tokens</title></rect>
-  <rect x="799.6" y="249.0" width="9.4" height="3.0" rx="2" fill="#0969DA"><title>2026-12-09: 424.7K tokens</title></rect>
+  <rect x="440.0" y="243.4" width="9.4" height="8.6" rx="2" fill="#0969DA"><title>2026-11-11: 302.1M tokens</title></rect>
+  <rect x="452.4" y="234.4" width="9.4" height="17.6" rx="2" fill="#0969DA"><title>2026-11-12: 617.8M tokens</title></rect>
+  <rect x="464.8" y="243.6" width="9.4" height="8.4" rx="2" fill="#0969DA"><title>2026-11-13: 296.0M tokens</title></rect>
+  <rect x="477.2" y="241.8" width="9.4" height="10.2" rx="2" fill="#0969DA"><title>2026-11-14: 357.6M tokens</title></rect>
+  <rect x="489.6" y="243.9" width="9.4" height="8.1" rx="2" fill="#0969DA"><title>2026-11-15: 286.0M tokens</title></rect>
+  <rect x="502.0" y="248.4" width="9.4" height="3.6" rx="2" fill="#0969DA"><title>2026-11-16: 127.6M tokens</title></rect>
+  <rect x="514.4" y="248.7" width="9.4" height="3.3" rx="2" fill="#0969DA"><title>2026-11-17: 114.4M tokens</title></rect>
+  <rect x="526.8" y="237.6" width="9.4" height="14.4" rx="2" fill="#0969DA"><title>2026-11-18: 506.7M tokens</title></rect>
+  <rect x="539.2" y="249.0" width="9.4" height="3.0" rx="2" fill="#0969DA"><title>2026-11-19: 100.9M tokens</title></rect>
+  <rect x="551.6" y="216.6" width="9.4" height="35.4" rx="2" fill="#0969DA"><title>2026-11-20: 1.24B tokens</title></rect>
+  <rect x="564.0" y="224.4" width="9.4" height="27.6" rx="2" fill="#0969DA"><title>2026-11-21: 968.8M tokens</title></rect>
+  <rect x="576.4" y="249.0" width="9.4" height="3.0" rx="2" fill="#0969DA"><title>2026-11-22: 73.4M tokens</title></rect>
+  <rect x="588.8" y="240.4" width="9.4" height="11.6" rx="2" fill="#0969DA"><title>2026-11-23: 406.4M tokens</title></rect>
+  <rect x="601.2" y="241.4" width="9.4" height="10.6" rx="2" fill="#0969DA"><title>2026-11-24: 373.9M tokens</title></rect>
+  <rect x="613.6" y="221.1" width="9.4" height="30.9" rx="2" fill="#0969DA"><title>2026-11-25: 1.09B tokens</title></rect>
+  <rect x="626.0" y="226.7" width="9.4" height="25.3" rx="2" fill="#0969DA"><title>2026-11-26: 890.7M tokens</title></rect>
+  <rect x="638.4" y="237.0" width="9.4" height="15.0" rx="2" fill="#0969DA"><title>2026-11-27: 528.9M tokens</title></rect>
+  <rect x="650.8" y="237.3" width="9.4" height="14.7" rx="2" fill="#0969DA"><title>2026-11-28: 517.7M tokens</title></rect>
+  <rect x="663.2" y="248.8" width="9.4" height="3.2" rx="2" fill="#0969DA"><title>2026-11-29: 113.9M tokens</title></rect>
+  <rect x="675.6" y="243.1" width="9.4" height="8.9" rx="2" fill="#0969DA"><title>2026-11-30: 313.9M tokens</title></rect>
+  <rect x="688.0" y="249.0" width="9.4" height="3.0" rx="2" fill="#0969DA"><title>2026-12-01: 2.7M tokens</title></rect>
+  <rect x="700.4" y="236.9" width="9.4" height="15.1" rx="2" fill="#0969DA"><title>2026-12-02: 529.6M tokens</title></rect>
+  <rect x="712.8" y="231.5" width="9.4" height="20.5" rx="2" fill="#0969DA"><title>2026-12-03: 720.5M tokens</title></rect>
+  <rect x="725.2" y="235.6" width="9.4" height="16.4" rx="2" fill="#0969DA"><title>2026-12-04: 577.1M tokens</title></rect>
+  <rect x="737.6" y="208.9" width="9.4" height="43.1" rx="2" fill="#0969DA"><title>2026-12-05: 1.51B tokens</title></rect>
+  <rect x="750.0" y="182.0" width="9.4" height="70.0" rx="2" fill="#0969DA"><title>2026-12-06: 2.46B tokens</title></rect>
+  <rect x="762.4" y="244.2" width="9.4" height="7.8" rx="2" fill="#0969DA"><title>2026-12-07: 274.9M tokens</title></rect>
+  <rect x="774.8" y="245.9" width="9.4" height="6.1" rx="2" fill="#0969DA"><title>2026-12-08: 216.1M tokens</title></rect>
+  <rect x="787.2" y="244.1" width="9.4" height="7.9" rx="2" fill="#0969DA"><title>2026-12-09: 277.3M tokens</title></rect>
+  <rect x="799.6" y="249.0" width="9.4" height="3.0" rx="2" fill="#0969DA"><title>2026-12-10: 37.2M tokens</title></rect>
   <text x="440" y="270" class="axis">30 days ago</text>
   <text x="812" y="270" class="axis" text-anchor="end">today</text>
   </g>

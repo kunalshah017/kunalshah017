@@ -22,6 +22,7 @@
 ## Recently Merged
 
 <!-- recent-prs:start -->
+- **[pingaura-wordpress](https://github.com/pingaura-ai/pingaura-wordpress)** · [Serve AuraLeads lead pages under a path on your site (1.5.0)](https://github.com/pingaura-ai/pingaura-wordpress/pull/4) · 31 Dec 2026
 - **[buymychat](https://github.com/Team-Managed/buymychat)** · [BMC-97: Wallet onboarding: themed connect page, name only to sell, skip a funded top-up, release 0.1.2](https://github.com/Team-Managed/buymychat/pull/78) · 6 Dec 2026
 - **[buymychat](https://github.com/Team-Managed/buymychat)** · [BMC-34: a new opening hook that names no single coding agent](https://github.com/Team-Managed/buymychat/pull/77) · 6 Dec 2026
 <!-- recent-prs:end -->
